@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
+	<classpathentry kind="src" path="Operators/src"/>
+	<classpathentry kind="src" path="Variable_DataType_TypeConversion_Casting"/>
+	<classpathentry kind="output" path="Operators/bin"/>
+</classpath>
